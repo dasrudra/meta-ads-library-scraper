@@ -22,6 +22,20 @@ It collects structured ad data, handles pagination, retries temporary API failur
 - Command-line interface built with Typer
 - Tests for normalization, exporting, parsing, pagination, and validation
 
+## Live API access note
+
+This project is implemented against the official Meta Ads Library API and requires a valid `META_ACCESS_TOKEN` in a local `.env` file for live API calls.
+
+A real token is not committed for security reasons. The repository includes `.env.example` so reviewers can add their own token.
+
+Meta identity/location confirmation can take several days, so this repository also includes unit tests and sample output files to demonstrate the scraper's pagination, normalization, and export behavior without exposing a personal token.
+
+Sample output files are available in:
+
+````text
+sample_outputs/sample_ads.csv
+sample_outputs/sample_ads.json
+
 ## Project structure
 
 ```text
@@ -43,4 +57,4 @@ meta-ads-library-scraper/
 ├── pyproject.toml
 ├── README.md
 └── requirements.txt
-```
+````
