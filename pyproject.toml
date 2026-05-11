@@ -1,0 +1,13 @@
+[project]
+name = "meta-ads-library-scraper"
+version = "0.1.0"
+description = "A clean Python CLI scraper for the Meta Ads Library API."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F"]
+ignore = ["E501"]
